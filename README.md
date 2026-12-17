@@ -95,7 +95,7 @@ The portfolio can be deployed using platforms such as Vercel.
 - **LinkedIn:** [Seltim Katzing Bale](https://www.linkedin.com/)
 - **GitHub:** [GitHub](https://github.com/)
 - **X (Twitter):** [Connect on X](https://x.com/)
-- **WhatsApp:** Add your contact link here.
+- **WhatsApp:** 08144011612.
 
 ---
 
